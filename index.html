@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApexFinder Bootcamp - Sua 1ª Venda em 24h</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="Descubra exatamente quais produtos estão vendendo agora na Shopee, crie seus anúncios e faça sua primeira venda em 24 horas - tudo prático e passo a passo.">
+  <meta name="keywords" content="shopee, bootcamp, vendas online, dropshipping, marketing digital, apexfinder">
+  <meta name="author" content="ApexFinder">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="light">
+
+  <!-- ==========================================
+       DARK MODE SWITCH
+       ========================================== -->
+  <div class="theme-switch-wrapper">
+    <label class="theme-switch" for="checkbox">
+      <input type="checkbox" id="checkbox">
+      <div class="slider">
+        <div class="slider-icons">
+          <span>☀️</span>
+          <span>🌙</span>
+        </div>
+      </div>
+    </label>
+  </div>
+
+  <!-- ==========================================
+       SEÇÃO 1: HERO
+       ========================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tagline">
+          <span class="scanning-pulse"></span>
+          Método Prático 24 Horas
+        </span>
+        <h1 class="hero-headline">
+          Como Fazer Sua <span class="highlight-coral">1ª Venda na Shopee em 24 Horas</span> (Mesmo Começando do Zero)
+        </h1>
+        <p class="hero-subheadline">
+          Descubra exatamente quais produtos estão vendendo AGORA, como estruturar seus primeiros anúncios e fechar sua primeira venda antes de amanhã cair - sem gastar nada em tráfego.
+        </p>
+        <button class="cta-btn cta-btn-xl go-to-checkout" id="hero-cta-btn">
+          QUERO COMEÇAR AGORA
+        </button>
+      </div>
+
+      <!-- Simulator Mockup representing ApexFinder -->
+      <div class="hero-mockup-container" id="apexfinder-mockup">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <span class="mockup-dot red"></span>
+            <span class="mockup-dot yellow"></span>
+            <span class="mockup-dot green"></span>
+          </div>
+          <span class="mockup-title">APEXFINDER v2.4 - DASHBOARD</span>
+        </div>
+        <div class="mockup-content">
+          
+          <!-- Step 1: Scanning -->
+          <div class="simulator-step active" id="sim-step-1">
+            <div class="step-scan-header">
+              <span class="scanning-pulse"></span>
+              <span>Analisando tendências na Shopee em tempo real...</span>
+            </div>
+            <div class="scan-progress-bar">
+              <div class="scan-progress-fill"></div>
+            </div>
+            <div class="scan-list">
+              <div class="scan-item">
+                <span>🔍 Analisando volume de buscas...</span>
+                <span class="scan-item-badge">OK</span>
+              </div>
+              <div class="scan-item">
+                <span>📈 Mapeando produtos em alta de vendas...</span>
+                <span class="scan-item-badge">Processando...</span>
+              </div>
+              <div class="scan-item">
+                <span>🤖 Filtrando baixa concorrência + margem alta...</span>
+                <span class="scan-item-badge">Aguardando</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Winner Found -->
+          <div class="simulator-step" id="sim-step-2">
+            <div class="winner-alert">
+              <span>🎯</span>
+              <strong>PRODUTO TREND ENCONTRADO COM SUCESSO!</strong>
+            </div>
+            <div class="winner-card">
+              <div class="winner-img">🔋</div>
+              <div class="winner-details">
+                <h4>Mini Processador Recarregável Sem Fio</h4>
+                <div class="winner-stats">
+                  <span>Margem: <b>72%</b></span>
+                  <span>Tendência: <b class="stat-trend">+340% 🔥</b></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Copy & Paste / Publishing -->
+          <div class="simulator-step" id="sim-step-3">
+            <div class="publishing-steps">
+              <div class="pub-step done">
+                <div class="pub-icon-wrapper">1</div>
+                <span>Gerando Título de Alta Conversão</span>
+              </div>
+              <div class="pub-step done">
+                <div class="pub-icon-wrapper">2</div>
+                <span>Copiando Imagens Otimizadas</span>
+              </div>
+              <div class="pub-step done" id="pub-step-3-wait">
+                <div class="pub-icon-wrapper">3</div>
+                <span>Anúncio pronto para publicação...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Sales Alert -->
+          <div class="simulator-step" id="sim-step-4">
+            <div class="sales-phone-mockup">
+              <div class="sales-header-widget">
+                <span class="sales-total-today" id="live-sales-amount">R$ 0,00</span>
+                <p style="margin: 0; font-size: 10px; color: #94A3B8;">FATURAMENTO HOJE</p>
+              </div>
+              <div class="sales-notifications" id="sales-notifications-box">
+                <!-- Notifications dynamically added in JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 2: PROBLEMA
+       ========================================== -->
+  <section class="bg-alt" id="problema">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>Essa É Sua Maior Frustração?</h2>
+        <p>A verdade é que a maioria dos iniciantes falha pelos mesmos motivos básicos.</p>
+      </div>
+
+      <div class="problem-list">
+        <div class="problem-item">
+          <span class="problem-icon">❌</span>
+          <p class="problem-text">Sabe que Shopee gera dinheiro, mas não sabe qual produto vender</p>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">❌</span>
+          <p class="problem-text">Viu gente ganhando, mas não sabe por onde começar</p>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">❌</span>
+          <p class="problem-text">Fez anúncios, mas ninguém viu e desistiu</p>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">❌</span>
+          <p class="problem-text">Gastou dinheiro em curso que não mostrou resultado real</p>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">❌</span>
+          <p class="problem-text">Está preso em "análise paralisa" e nunca começa</p>
+        </div>
+      </div>
+
+      <p class="problem-closing highlight-coral">
+        Se respondeu SIM em qualquer uma... Você não está sozinho. Mas tem uma solução.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 3: TRANSFORMAÇÃO
+       ========================================== -->
+  <section id="transformacao">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>De Qual Lado Você Quer Estar Amanhã?</h2>
+        <p>A diferença entre o fracasso constante e o sucesso nas vendas online está na ferramenta que você usa.</p>
+      </div>
+
+      <div class="grid-cards transform-grid">
+        <!-- Antes -->
+        <div class="transform-card antes">
+          <h3 class="transform-card-title highlight-coral">Antes</h3>
+          <ul class="transform-list">
+            <li class="transform-list-item" style="color: #EF4444;">❌ Perdido</li>
+            <li class="transform-list-item" style="color: #EF4444;">❌ Inseguro</li>
+            <li class="transform-list-item" style="color: #EF4444;">❌ 0 vendas</li>
+            <li class="transform-list-item" style="color: #EF4444;">❌ Procrastina</li>
+            <li class="transform-list-item" style="color: #EF4444;">❌ Gasta dinheiro</li>
+          </ul>
+        </div>
+
+        <!-- Depois -->
+        <div class="transform-card depois">
+          <h3 class="transform-card-title highlight-teal">Depois</h3>
+          <ul class="transform-list">
+            <li class="transform-list-item" style="color: #10B981;">✅ Claro</li>
+            <li class="transform-list-item" style="color: #10B981;">✅ Confiante</li>
+            <li class="transform-list-item" style="color: #10B981;">✅ 1ª venda!</li>
+            <li class="transform-list-item" style="color: #10B981;">✅ Agiu em 24h</li>
+            <li class="transform-list-item" style="color: #10B981;">✅ Ganhou dinheiro</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="transform-center-phrase">
+        "Você vai PROVAR para si mesmo que é possível em menos de 24h"
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 4: APRESENTAÇÃO DA SOLUÇÃO
+       ========================================== -->
+  <section class="bg-alt" id="solucao">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>A Solução Existe. E É Mais Simples Do Que Você Pensa.</h2>
+        <h3 class="highlight-teal" style="font-size: 24px; margin-top: 10px;">ApexFinder Bootcamp "Sua 1ª Venda em 24h"</h3>
+      </div>
+      <p class="solution-subtitle">
+        Não é um curso teórico. Não é motivacional vazio. É um MÉTODO PRÁTICO que funciona.
+      </p>
+
+      <div class="grid-cards solution-grid">
+        <!-- Passo 1 -->
+        <div class="premium-card step-card">
+          <span class="step-number">1️⃣</span>
+          <h3>Aprender qual produto vender</h3>
+          <p>Usando ferramenta que analisa trends em tempo real na Shopee.</p>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="premium-card step-card">
+          <span class="step-number">2️⃣</span>
+          <h3>Estruturar seu 1º anúncio</h3>
+          <p>Template pronto de altíssima conversão, você só precisa adaptar.</p>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="premium-card step-card">
+          <span class="step-number">3️⃣</span>
+          <h3>Publicar na Shopee</h3>
+          <p>Passo a passo visual e extremamente simplificado em 10 minutos.</p>
+        </div>
+
+        <!-- Passo 4 -->
+        <div class="premium-card step-card">
+          <span class="step-number">4️⃣</span>
+          <h3>Fazer sua 1ª venda</h3>
+          <p>Estou literalmente aqui no suporte e nas lives enquanto você executa.</p>
+        </div>
+      </div>
+
+      <p class="solution-closing highlight-coral">
+        Tudo em menos de 24 horas. Tudo prático. Sem blá blá blá.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 5: O QUE ESTÁ INCLUÍDO
+       ========================================== -->
+  <section id="conteudo">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>O Que Está Incluso No Seu Acesso</h2>
+        <p>Todo o ecossistema necessário para você fazer sua primeira venda rápido.</p>
+      </div>
+
+      <div class="grid-cards included-grid">
+        
+        <!-- Card 1 -->
+        <div class="premium-card included-card">
+          <div class="included-badge">📹</div>
+          <h3 class="included-title">5 AULAS VIDEOAULA</h3>
+          <ul class="included-sublist">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><b>Módulo 1:</b> Como Usar ApexFinder (10 min)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><b>Módulo 2:</b> Escolher Produto Certo (15 min)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><b>Módulo 3:</b> Criar Anúncio Matador (10 min)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><b>Módulo 4:</b> Estratégia Mínima (20 min)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><b>Módulo 5:</b> Fechar Venda (Live comigo)</span>
+            </li>
+          </ul>
+          <div class="included-meta">Tempo total: 2-3 horas</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="premium-card included-card">
+          <div class="included-badge">🛠️</div>
+          <h3 class="included-title">FERRAMENTAS INCLUSAS</h3>
+          <ul class="included-sublist">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Acesso ApexFinder 1 mês (Analisa produtos em tempo real)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Template de Anúncios (Copiar e colar)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Checklist de Publicação (Não esqueça nada)</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Grupo Privado WhatsApp (Tirar dúvidas direto)</span>
+            </li>
+          </ul>
+          <div class="included-meta">Suporte integral incluso</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="premium-card included-card">
+          <div class="included-badge">🎁</div>
+          <h3 class="included-title">BÔNUS EXCLUSIVOS</h3>
+          <ul class="included-sublist">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Planilha de Cálculo de Margem Lucro</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>5 Ideias de Produtos que mais vendem NOW</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Aula Extra: Como lidar com Devoluções</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Acesso vitalício a todas as atualizações</span>
+            </li>
+          </ul>
+          <div class="included-meta">Mais de R$ 297 em bônus</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 6: PROOF
+       ========================================== -->
+  <section class="bg-alt" id="depoimentos">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>VEJO PESSOAS TENDO SUCESSO</h2>
+        <p>Eles aplicaram exatamente os mesmos passos práticos do bootcamp.</p>
+      </div>
+
+      <div class="grid-cards proof-grid">
+        
+        <!-- Depoimento 1 -->
+        <div class="premium-card proof-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="proof-text">
+            "Fiz meu 1º anúncio em 2h. Vendi em 6h - R$180!"
+          </p>
+          <span class="proof-author">Maria, São Paulo</span>
+        </div>
+
+        <!-- Depoimento 2 -->
+        <div class="premium-card proof-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="proof-text">
+            "Pensei que era impossível. Agora tenho 3 produtos vendendo - R$1.2K esse mês"
+          </p>
+          <span class="proof-author">João, Minas Gerais</span>
+        </div>
+
+        <!-- Depoimento 3 -->
+        <div class="premium-card proof-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="proof-text">
+            "O melhor parte? Nenhuma teoria inútil. Só ação."
+          </p>
+          <span class="proof-author">Ana, Rio</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 7: REMOVENDO OBJEÇÕES (FAQ Accordion)
+       ========================================== -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Suas Dúvidas Respondidas</h2>
+        <p>Tire suas dúvidas e comece com total segurança hoje mesmo.</p>
+      </div>
+
+      <div class="faq-container">
+        
+        <!-- FAQ Item 1 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-1">
+            <span>❓ Eu NUNCA vendi na Shopee... Consigo?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Sim. A maioria dos meus clientes começou do zero. O método funciona porque é passo a passo. Nada de teoria - só prática.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-2">
+            <span>❓ E se não conseguir vender em 24h?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Você terá acesso vitalício ao método. Pode fazer em 24h, 2 dias, 1 semana. O importante é que você FAZ, não quando.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-3">
+            <span>❓ Quanto vou gastar em estoque?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Zero. ApexFinder funciona com dropshipping. Você não compra nada antes da venda. Você vende → Recebe → Compra e envia.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-4">
+            <span>❓ E se der problema com cliente?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Ensinamos como lidar. Temos aula extra sobre devoluções, reclamações, etc. Fazem parte do negócio.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-5">
+            <span>❓ Preciso de dinheiro para começar?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Não precisa gastar com tráfego. Método funciona organicamente. Você gasta apenas com seu 1º estoque.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 6 -->
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" id="faq-btn-6">
+            <span>❓ Posso vender enquanto estudo?</span>
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ✅ Pode! Muitos fazem isso. Método é rápido, não atrapalha outras coisas.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 8: URGÊNCIA + SCARCITY
+       ========================================== -->
+  <section class="bg-alt" id="urgencia">
+    <div class="container">
+      <div class="urgency-section">
+        <h2 class="urgency-title">⏰ MAS ESPERA...</h2>
+        <p class="urgency-subtitle">Essa oportunidade tem prazo.</p>
+        
+        <div class="urgency-points">
+          <div class="urgency-bullet">
+            <span>🔴</span>
+            <strong>Apenas 10 vagas desse mês</strong>
+          </div>
+          <div class="urgency-bullet">
+            <span>🔴</span>
+            <strong>Preço sobe para R$297 no 15º aluno</strong>
+          </div>
+          <div class="urgency-bullet">
+            <span>🔴</span>
+            <strong>Bônus extras (R$197 de valor) saem quando 5 alunos entram</strong>
+          </div>
+        </div>
+
+        <div class="urgency-highlight">
+          <strong>Não é ameaça. É realidade.</strong> Qualidade > quantidade. Turmas pequenas = melhor suporte
+        </div>
+
+        <div class="urgency-counter">
+          Vagas restantes: 7️⃣
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 9: GARANTIA
+       ========================================== -->
+  <section id="garantia">
+    <div class="container">
+      <div class="guarantee-wrapper">
+        <div class="guarantee-badge-container">
+          <svg class="guarantee-badge-svg" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--primary)" stroke-width="4" stroke-dasharray="4 2"/>
+            <circle cx="50" cy="50" r="38" fill="var(--bg-secondary)"/>
+            <polygon points="50,18 58,35 77,38 63,51 66,70 50,61 34,70 37,51 23,38 42,35" fill="var(--primary)"/>
+            <text x="50" y="80" text-anchor="middle" font-family="var(--font-heading)" font-weight="700" font-size="10" fill="var(--text-main)">7 DIAS</text>
+          </svg>
+        </div>
+        <div class="guarantee-text-container">
+          <h2 class="guarantee-title highlight-coral">🛡️ GARANTIA DE 7 DIAS</h2>
+          <p class="guarantee-text">
+            Testou. Não gostou? Devolvemos 100% do seu dinheiro. Sem perguntas. Sem drama. Sem suplicar. Se em 7 dias você achar que não vale os R$97, é só falar. Seu risco = ZERO. <span class="weight-bold highlight-teal">[Por quê? Porque funciona. Não me preocupo.]</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 10: FORMULÁRIO DE INSCRIÇÃO
+       ========================================== -->
+  <section class="bg-alt" id="checkout-section">
+    <div class="container text-center">
+      <div class="section-header">
+        <h2>SIM! Quero Minha 1ª Venda em 24h</h2>
+        <p>Preencha os dados abaixo de forma segura para liberar seu acesso imediato.</p>
+      </div>
+
+      <div class="checkout-form-container">
+        
+        <!-- Registration Form -->
+        <form id="lead-checkout-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="email">📧 E-mail (obrigatório)</label>
+            <div class="form-input-wrapper">
+              <span class="form-input-icon">📩</span>
+              <input type="email" id="email" class="form-input" placeholder="seuemail@exemplo.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="whatsapp">📱 Telefone/WhatsApp (obrigatório)</label>
+            <div class="form-input-wrapper">
+              <span class="form-input-icon">💬</span>
+              <input type="tel" id="whatsapp" class="form-input" placeholder="(11) 99999-9999" required>
+            </div>
+          </div>
+
+          <button type="submit" class="cta-btn form-cta-submit" id="btn-submit-lead">
+            CONFIRMAR INSCRIÇÃO
+          </button>
+
+          <div class="form-security">
+            <span>🔒</span>
+            <span>Seus dados são seguros</span>
+          </div>
+        </form>
+
+        <!-- Form Success State -->
+        <div class="form-success-state" id="success-state-container">
+          <div class="success-icon-badge">✓</div>
+          <h3 class="success-headline highlight-teal">Inscrição Confirmada! 🚀</h3>
+          <p style="font-size: 14px; margin-bottom: 10px;">Você receberá em instantes:</p>
+          <ul class="success-bullets">
+            <li>• Link de acesso em 2 minutos</li>
+            <li>• 1ª aula liberada na hora</li>
+            <li>• Convite para grupo de suporte</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SEÇÃO 11: LAST CALL
+       ========================================== -->
+  <section id="last-call">
+    <div class="container text-center last-call-container">
+      <div class="section-header">
+        <h2>Pronto?</h2>
+        <p>Aqui está o que vai acontecer:</p>
+      </div>
+
+      <div class="last-call-list">
+        <div class="last-call-step">
+          <div class="last-call-step-num">1</div>
+          <span>Clica o botão embaixo</span>
+        </div>
+        <div class="last-call-step">
+          <div class="last-call-step-num">2</div>
+          <span>Confirma email</span>
+        </div>
+        <div class="last-call-step">
+          <div class="last-call-step-num">3</div>
+          <span>Recebe acesso em 2 min</span>
+        </div>
+        <div class="last-call-step">
+          <div class="last-call-step-num">4</div>
+          <span>Começa a aula 1 agora</span>
+        </div>
+        <div class="last-call-step">
+          <div class="last-call-step-num">5</div>
+          <span>Faz sua 1ª venda em 24h</span>
+        </div>
+      </div>
+
+      <p class="weight-bold" style="font-size: 18px; margin-bottom: 25px;">Tudo pronto?</p>
+      
+      <button class="cta-btn cta-btn-xl go-to-checkout" style="width: 100%; max-width: 450px;" id="last-call-cta-btn">
+        QUERO COMEÇAR AGORA
+      </button>
+
+      <p class="last-call-ps">
+        <strong>P.S.</strong> Vagas limitadas. Sério.<br>
+        <strong>P.P.S.</strong> Se ficar com dúvida, manda WhatsApp. Respondo.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       STICKY CTA (Mobile scroll banner)
+       ========================================== -->
+  <div class="sticky-cta" id="mobile-sticky-cta">
+    <div class="sticky-info">
+      <span class="sticky-title">ApexFinder Bootcamp</span>
+      <span class="sticky-sub">Sua 1ª Venda em 24h</span>
+    </div>
+    <button class="cta-btn sticky-btn go-to-checkout" id="sticky-cta-btn">QUERO COMEÇAR</button>
+  </div>
+
+  <!-- ==========================================
+       SCRIPTS SECTION
+       ========================================== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      /* --- Theme Switcher Logic --- */
+      const toggleSwitch = document.querySelector('#checkbox');
+      const currentTheme = localStorage.getItem('theme') || 'light';
+
+      document.body.setAttribute('data-theme', currentTheme);
+      if (currentTheme === 'dark') {
+        toggleSwitch.checked = true;
+      }
+
+      toggleSwitch.addEventListener('change', (e) => {
+        if (e.target.checked) {
+          document.body.setAttribute('data-theme', 'dark');
+          localStorage.setItem('theme', 'dark');
+        } else {
+          document.body.setAttribute('data-theme', 'light');
+          localStorage.setItem('theme', 'light');
+        }
+      });
+
+      /* --- Smooth Scroll to Checkout Section --- */
+      const ctaButtons = document.querySelectorAll('.go-to-checkout');
+      const checkoutSection = document.getElementById('checkout-section');
+
+      ctaButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          checkoutSection.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      /* --- FAQ Accordion Functionality --- */
+      const faqItems = document.querySelectorAll('.faq-item');
+
+      faqItems.forEach(item => {
+        const header = item.querySelector('.faq-header');
+        
+        header.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          
+          // Close all FAQ items
+          faqItems.forEach(i => {
+            i.classList.remove('open');
+            i.querySelector('.faq-header').setAttribute('aria-expanded', 'false');
+          });
+
+          // Toggle current
+          if (!isOpen) {
+            item.classList.add('open');
+            header.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* --- Sticky CTA Display logic on scroll (Mobile only) --- */
+      const mobileSticky = document.getElementById('mobile-sticky-cta');
+      const heroCta = document.getElementById('hero-cta-btn');
+      
+      window.addEventListener('scroll', () => {
+        if (window.innerWidth <= 768) {
+          const heroCtaBottom = heroCta.getBoundingClientRect().bottom + window.scrollY;
+          const currentScroll = window.scrollY;
+          
+          if (currentScroll > heroCtaBottom) {
+            mobileSticky.classList.add('visible');
+          } else {
+            mobileSticky.classList.remove('visible');
+          }
+        } else {
+          mobileSticky.classList.remove('visible');
+        }
+      });
+
+      /* --- ApexFinder Interactive Simulator Control --- */
+      const steps = [
+        document.getElementById('sim-step-1'),
+        document.getElementById('sim-step-2'),
+        document.getElementById('sim-step-3'),
+        document.getElementById('sim-step-4')
+      ];
+      
+      let currentStepIndex = 0;
+      const salesNotificationsBox = document.getElementById('sales-notifications-box');
+      const liveSalesAmount = document.getElementById('live-sales-amount');
+      
+      const salesMockData = [
+        { title: "Nova Venda! +R$39,90", desc: "Mini Processador Recarregável", time: "agora mesmo", amt: 39.90 },
+        { title: "Nova Venda! +R$39,90", desc: "Mini Processador Recarregável", time: "1 min atrás", amt: 39.90 },
+        { title: "Nova Venda! +R$39,90", desc: "Mini Processador Recarregável", time: "3 min atrás", amt: 39.90 }
+      ];
+
+      function runSimulatorLoop() {
+        // Reset steps
+        steps.forEach(step => step.classList.remove('active'));
+        
+        // Show current step
+        steps[currentStepIndex].classList.add('active');
+
+        if (currentStepIndex === 0) {
+          // Progress bar starts filling up (via CSS animation)
+          setTimeout(() => {
+            currentStepIndex = 1;
+            runSimulatorLoop();
+          }, 3500);
+        } 
+        else if (currentStepIndex === 1) {
+          // Trend winner discovered
+          setTimeout(() => {
+            currentStepIndex = 2;
+            runSimulatorLoop();
+          }, 3000);
+        } 
+        else if (currentStepIndex === 2) {
+          // Auto publish
+          const progressWait = document.getElementById('pub-step-3-wait');
+          setTimeout(() => {
+            progressWait.innerHTML = '<div class="pub-icon-wrapper">✓</div><span>Anúncio Publicado com Sucesso! 🚀</span>';
+            progressWait.style.color = 'var(--secondary)';
+            
+            setTimeout(() => {
+              currentStepIndex = 3;
+              runSimulatorLoop();
+            }, 2000);
+
+          }, 1500);
+        } 
+        else if (currentStepIndex === 3) {
+          // Sale phone screen notification animation
+          salesNotificationsBox.innerHTML = '';
+          liveSalesAmount.textContent = "R$ 0,00";
+          let totalSales = 0;
+
+          // Add notification list one by one with a stagger
+          salesMockData.forEach((sale, i) => {
+            setTimeout(() => {
+              const notif = document.createElement('div');
+              notif.className = 'sale-notif';
+              notif.innerHTML = `
+                <div class="sale-notif-icon">🎯</div>
+                <div class="sale-notif-body">
+                  <div class="sale-notif-title">${sale.title}</div>
+                  <div class="sale-notif-text">${sale.desc}</div>
+                </div>
+                <div class="sale-notif-time">${sale.time}</div>
+              `;
+              salesNotificationsBox.appendChild(notif);
+              
+              totalSales += sale.amt;
+              liveSalesAmount.textContent = `R$ ${totalSales.toFixed(2).replace('.', ',')}`;
+            }, i * 1500);
+          });
+
+          // Wait at final step, then reset
+          setTimeout(() => {
+            // Reset Step 3 message back to wait
+            document.getElementById('pub-step-3-wait').innerHTML = '<div class="pub-icon-wrapper">3</div><span>Anúncio pronto para publicação...</span>';
+            document.getElementById('pub-step-3-wait').style.color = '#94A3B8';
+            currentStepIndex = 0;
+            runSimulatorLoop();
+          }, 8000);
+        }
+      }
+
+      runSimulatorLoop(); // Start simulator
+
+      /* --- Form Validation and Submission Logic --- */
+      const leadForm = document.getElementById('lead-checkout-form');
+      const emailInput = document.getElementById('email');
+      const whatsappInput = document.getElementById('whatsapp');
+      const formSuccess = document.getElementById('success-state-container');
+
+      // WhatsApp Formatting Mask
+      whatsappInput.addEventListener('input', (e) => {
+        let x = e.target.value.replace(/\D/g, '').match(/(\d{0,2})(\d{0,5})(\d{0,4})/);
+        e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
+      });
+
+      leadForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        let isValid = true;
+        
+        // Custom simple validation styling
+        if (!emailInput.value.includes('@') || emailInput.value.length < 5) {
+          emailInput.style.borderColor = 'var(--danger)';
+          isValid = false;
+        } else {
+          emailInput.style.borderColor = 'var(--card-border)';
+        }
+
+        if (whatsappInput.value.length < 10) {
+          whatsappInput.style.borderColor = 'var(--danger)';
+          isValid = false;
+        } else {
+          whatsappInput.style.borderColor = 'var(--card-border)';
+        }
+
+        if (isValid) {
+          const btnSubmit = document.getElementById('btn-submit-lead');
+          btnSubmit.disabled = true;
+          btnSubmit.textContent = "PROCESSANDO...";
+          
+          // Simulate API dispatch latency
+          setTimeout(() => {
+            leadForm.style.display = 'none';
+            formSuccess.style.display = 'block';
+          }, 1500);
+        }
+      });
+      
+    });
+  </script>
+</body>
+</html>
